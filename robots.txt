@@ -24,4 +24,5 @@ Allow: /
 User-agent: Bingbot
 Allow: /
 
-# Sitemap (add a URL here if you create a sitemap later)
+# Sitemap (独自ドメイン運用時はURLを差し替えてください)
+Sitemap: https://orexinai.github.io/Book-in-the-Box-Calculator/sitemap.xml
